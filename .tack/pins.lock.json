@@ -23,18 +23,18 @@
     "type": "github",
     "owner": "llakala",
     "repo": "lladios",
-    "rev": "eaf4a4742c8019270e2da1c0cee1b3420c72e559",
-    "narHash": "sha256-+Dq7rgCnQdvFQzYmbkd0C9lDKLqsj1qAdkMSBK4PVZM=",
-    "lastModified": 1795578413,
+    "rev": "a0bf61f29eb72e2e2b2c32940d36999d5a21bfad",
+    "narHash": "sha256-acHvTqsaDWksXGrgp3e2mPCf9CIoy/VfCJiY8ewiSAY=",
+    "lastModified": 1795923765,
     "public": true
   },
   "adios-wrappers": {
     "type": "github",
     "owner": "llakala",
     "repo": "adios-wrappers",
-    "rev": "22ebaf40a33c73a11cda9c97788c0133ae94f919",
-    "narHash": "sha256-stX/kUPxE97fWDHc0AKfpGkVmNwG81Avr4smkzkjZVg=",
-    "lastModified": 1795528059,
+    "rev": "718e5edbe70552d3137694a3ca922ebf770e8fed",
+    "narHash": "sha256-VwfH23W+EjKhq/F6mVqTg5+SDeCVae7M7NmW0vR83hs=",
+    "lastModified": 1795922366,
     "public": true
   },
   "agenix": {
