@@ -1,6 +1,10 @@
 [global]
 
-# autostart
+# +-----------------+
+# |    Autostart    |
+# +-----------------+
+# reminder to myself: toml lists are comma separated, do NOT make 
+# whitespace separated ones and then be surprised if it doesn't work!!!
 exec_once = [
 	"nightingale",
 	"awww-daemon",
@@ -13,7 +17,9 @@ exec_once = [
 	"xwl-notifier"
 ]
 
-# theming
+# +-----------------+
+# |     Theming     |
+# +-----------------+
 blur = 1
 blur_layer = 0
 blur_optimized = 0
@@ -58,7 +64,9 @@ scratchpad_color = 0x516c93ff
 global_color = 0xb153a7ff
 overlay_color = 0x14a57cff
 
-# animations
+# +------------------+
+# |    Animations    |
+# +------------------+
 tag_animation_direction = 1
 animations = 1
 layer_animations = 1
@@ -89,14 +97,18 @@ animation_curve_focus = [0.23, 1, 0.32, 1]
 animation_curve_opacity_fade_out = [0.5, 0.5, 0.75, 1.0]
 animation_curve_opacity_fade_in = [0.5, 0.5, 0.75, 1.0]
 
-# master layout settings
+# +------------------------+
+# | Master Layout Settings |
+# +------------------------+
 new_is_master=1
 default_master_factor=0.55
 default_master_count=1
 tag_num=9
 smart_gaps=0
 
-# dwindle layout settings
+# +-------------------------+
+# | Dwindle Layout Settings |
+# +-------------------------+
 dwindle_smart_split=0
 dwindle_drop_simple_split=1
 dwindle_manual_split=0
@@ -104,7 +116,9 @@ dwindle_horizontal_split=1
 dwindle_vertical_split=1
 dwindle_preserve_split=0
 
-# miscellaneous
+# +-------------------+
+# |   Miscellaneous   |
+# +-------------------+
 no_border_when_single = 0
 axis_bind_apply_timeout = 100
 focus_on_activate = 0
@@ -112,7 +126,6 @@ idle_inhibit_ignore_visible = 0
 sloppy_focus = 1
 warp_cursor = 1
 focus_cross_monitor = 1
-focus_cross_tag = 1
 enable_floating_snap = 0
 snap_distance = 30
 cursor_size = 24
@@ -120,20 +133,30 @@ cursor_theme = "WhiteSur-cursors"
 drag_tile_to_tile = 1
 drag_tile_small = 1
 
-# keyboard
+# +--------------+
+# |   Keyboard   |
+# +--------------+
 repeat_rate = 25
 repeat_delay = 600
 numlock_on = 0
 xkb_rules_layout = "us"
 
-# trackpad
+# +--------------+
+# |   Trackpad   |
+# +--------------+
 disable_trackpad = 1
 
-# mouse
+# +---------------+
+# |     Mouse     |
+# +---------------+
 mouse_natural_scrolling = 0
 mouse_accel_speed = -0.70
+# middle click paste as a "feature" existing is my personal 9/11
+disable_middle_paste = 1
 
-# monitors
+# +----------------+
+# |    Monitors    |
+# +----------------+
 [[rule.monitor_rule]]
 name = "DP-3"
 width = 2560
@@ -152,7 +175,9 @@ x = 0
 y = 0
 scale = 1
 
-# layout
+# +----------------+
+# |     Layout     |
+# +----------------+
 [[rule.tag_rule]]
 id = 1
 layout_name = "dwindle"
@@ -189,14 +214,18 @@ layout_name = "dwindle"
 id = 9
 layout_name = "dwindle"
 
-# layer rules
+# +-----------------+
+# |   Layer Rules   |
+# +-----------------+
 [[rule.layer_rule]]
 layer_name = "selection"
 no_animation = 1
 no_blur = 1
 no_shadow = 1
 
-# window rules
+# +------------------+
+# |   Window Rules   |
+# +------------------+
 [[rule.window_rule]]
 app_id = ".*"
 ignore_maximize = 1
@@ -207,7 +236,9 @@ is_global = 1
 is_overlay = 1
 title = "^(Picture-in-Picture)$"
 
-# binds
+# +-----------------+
+# |      Binds      |
+# +-----------------+
 [bind.default]
 "SUPER+SHIFT+R" = "reload_config"
 
