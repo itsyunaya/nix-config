@@ -12,8 +12,6 @@
 			enable = true;
 			package = wrappers.mango.drv;
 		};
-
-		steam.enable = true;
 	};
 
 	xdg.portal = {
