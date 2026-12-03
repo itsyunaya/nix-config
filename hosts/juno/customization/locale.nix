@@ -1,4 +1,4 @@
-{ pkgs, ... }: {
+{ lib, pkgs, ... }: {
 	fonts = {
 		packages = builtins.attrValues {
 			inherit
@@ -14,31 +14,32 @@
 			inherit (pkgs.nerd-fonts) jetbrains-mono;
 		};
 
-		fontconfig = {
-			defaultFonts = {
-				sansSerif = [ "Noto Sans" "Noto Sans CJK JP" ];
-				serif = [ "Noto Serif" "Noto Serif CJK JP" ];
-				emoji = [ "Noto Color Emoji" "Twitter Color Emoji" ];
-			};
-
-			useEmbeddedBitmaps = true;
+		fontconfig.defaultFonts = {
+			sansSerif = [ "Noto Sans" "Noto Sans CJK JP" ];
+			serif = [ "Noto Serif" "Noto Serif CJK JP" ];
+			emoji = [ "Noto Color Emoji" "Twitter Color Emoji" ];
 		};
 	};
 
 	time.timeZone = "Europe/Berlin";
 
-	i18n = {
-		defaultLocale = "en_US.UTF-8";
-		extraLocaleSettings = {
-			LC_ADDRESS = "de_DE.UTF-8";
-			LC_IDENTIFICATION = "de_DE.UTF-8";
-			LC_MEASUREMENT = "de_DE.UTF-8";
-			LC_MONETARY = "de_DE.UTF-8";
-			LC_NAME = "de_DE.UTF-8";
-			LC_NUMERIC = "de_DE.UTF-8";
-			LC_PAPER = "de_DE.UTF-8";
-			LC_TELEPHONE = "de_DE.UTF-8";
-			LC_TIME = "de_DE.UTF-8";
-		};
+	i18n = let
+		englishLocale = "en_US.UTF-8";
+		germanLocale = "de_DE.UTF-8";
+	in {
+		defaultLocale = englishLocale;
+		# these should be kept in sync and genAttrs
+		# is cleaner than writing it out imo
+		extraLocaleSettings = lib.genAttrs [
+			"LC_ADDRESS"
+			"LC_IDENTIFICATION"
+			"LC_MEASUREMENT"
+			"LC_MONETARY"
+			"LC_NAME"
+			"LC_NUMERIC"
+			"LC_PAPER"
+			"LC_TELEPHONE"
+			"LC_TIME"
+		] (_: germanLocale);
 	};
 }
