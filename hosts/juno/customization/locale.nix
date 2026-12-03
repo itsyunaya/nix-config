@@ -40,15 +40,5 @@
 			LC_TELEPHONE = "de_DE.UTF-8";
 			LC_TIME = "de_DE.UTF-8";
 		};
-
-		inputMethod = {
-			enable = true;
-			type = "fcitx5";
-			fcitx5.waylandFrontend = true;
-			fcitx5.addons = [
-				pkgs.fcitx5-mozc
-				pkgs.fcitx5-gtk
-			];
-		};
 	};
 }
