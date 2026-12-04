@@ -4,9 +4,10 @@
 		./debloat.nix
 		./direnv.nix
 		./env-vars.nix
-		./fish.nix
+		#./fish.nix
 		./nix.nix
 		./nixpkgs.nix
+		./nushell.nix
 		./packages.nix
 		./tack.nix
 	];

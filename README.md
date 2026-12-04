@@ -71,6 +71,7 @@ while creating my config. Do check them out as well!
 - [poz/niksos](https://git.poz.pet/poz/niksos) — The idea for this credits section
 - [NotAShelf/nyx](https://github.com/NotAShelf/nyx) — (Parts of the) config structure
 - [PartlyAwesome/nixos](https://github.com/PartlyAwesome/nixos) — Audio setup
+- [ptr.pet/Ark](https://tangled.org/ptr.pet/ark) — Sections of the Nushell config
 
 ## Note
 
