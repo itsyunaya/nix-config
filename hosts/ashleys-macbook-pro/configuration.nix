@@ -11,6 +11,7 @@ in {
 	};
 
 	imports = [
+		./nushell.nix
 		./programs.nix
 		./tack.nix
 		"${self}/modules/"

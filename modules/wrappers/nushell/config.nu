@@ -11,6 +11,11 @@ $env.config.cursor_shape.emacs = "blink_line"
 # we want to cache this since it's slow to call
 let hst = sys host
 
+# path is not set on macOS for some reason
+if $hst.long_os_version starts-with "macOS" {
+    $env.PATH = ($env.PATH | prepend '/run/current-system/sw/bin/')
+}
+
 # +---------------+
 # |    Colours    |
 # +---------------+
