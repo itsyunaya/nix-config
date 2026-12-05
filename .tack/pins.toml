@@ -51,6 +51,8 @@ adios.url = "gh:llakala/lladios"
 adios-wrappers.url = "gh:llakala/adios-wrappers"
 #adios-wrappers.url = "path:../projects/adios-wrappers"
 adios-wrappers.follows = { adios = "adios" }
+# TODO: remove once upstream merged my pr
+adios-wrappers.patches = ["patches/adios-wrappers/a-w-keychain-fix.patch"]
 
 # https://github.com/ryantm/agenix
 agenix.url = "gh:ryantm/agenix"
