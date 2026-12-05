@@ -1,4 +1,4 @@
-{ fnLib, inputs, lib, pkgs, self, ... }: {
+{ fnLib, inputs, pkgs, self, ... }: {
 	nix.settings.experimental-features = [
     	"nix-command"
     	"flakes"
@@ -34,6 +34,7 @@
 	};
 
 	environment.systemPackages = with pkgs; [
+		age
 		git
 		kitty.terminfo
 		vim

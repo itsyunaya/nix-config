@@ -16,7 +16,7 @@ _: {
 				}
 				{
 					url = "https://ci.itsyunaya.app/nix-cache";
-					public_key = "ci.itsyunaya.app-1:fG2iQIuGodAl7chEd/EXsxr0JpQYLe/P416IGq1ot4g=";
+					public_key = "ci.itsyunaya.app-1:ZHn4JGVRbjhEJea5DjYOfr7wMT4PzP5GyDBrbR3ibJw=";
 					priority = 30;
 				}
 			];

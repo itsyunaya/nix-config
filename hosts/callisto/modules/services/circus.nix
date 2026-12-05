@@ -1,4 +1,4 @@
-{ config, pkgs, ... }: {
+{ config, inputs, pkgs, ... }: {
 	systemd.services.circus-server.path = [ pkgs.git ];
 
 	services.circus = {
@@ -7,6 +7,10 @@
 		server.enable = true;
 		evaluator.enable = true;
 		queueRunner.enable = true;
+
+		evaluatorPackage = inputs.circus.packages.${pkgs.stdenv.hostPlatform.system}.circus-evaluator.overrideAttrs (old: {
+			RUST_MIN_STACK = "35651584";
+		});
 
 		settings = {
 			server = {
@@ -21,7 +25,7 @@
 			signing = {
 				enabled = true;
 				key_file = config.age.secrets.circus-cache-key.path;
-				public_key = "ci.itsyunaya.app-1:fG2iQIuGodAl7chEd/EXsxr0JpQYLe/P416IGq1ot4g=";
+				public_key = "ci.itsyunaya.app-1:ZHn4JGVRbjhEJea5DjYOfr7wMT4PzP5GyDBrbR3ibJw=";
 			};
 
 			evaluator.poll_interval = 300;
@@ -47,15 +51,6 @@
 			logs.compress = true;
 
 			declarative = {
-				users = [
-					{
-						username = "admin";
-						email = "hey@itsyunaya.app";
-						password_file = config.age.secrets.circus-admin-password.path;
-						role = "admin";
-					}
-				];
-
 				api_keys = [
 					{
 						name = "admin-key";

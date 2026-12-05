@@ -21,7 +21,7 @@
 
 			trusted-public-keys = [
 				"cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY="
-				"ci.itsyunaya.app-1:fG2iQIuGodAl7chEd/EXsxr0JpQYLe/P416IGq1ot4g="
+				"ci.itsyunaya.app-1:ZHn4JGVRbjhEJea5DjYOfr7wMT4PzP5GyDBrbR3ibJw="
 			];
 
 			use-xdg-base-directories = true;
