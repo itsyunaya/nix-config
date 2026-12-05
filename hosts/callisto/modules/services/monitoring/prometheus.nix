@@ -24,6 +24,14 @@
 					targets = [ "127.0.0.1:${toString config.services.prometheus.exporters.nginx.port}" ];
 				}];
 			}
+			{
+				job_name = "circus";
+				metrics_path = "/prometheus";
+				static_configs = [{
+					targets = [ "ci.itsyunaya.app" ];
+				}];
+			}
+
 		];
 	};
 }
