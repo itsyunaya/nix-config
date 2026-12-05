@@ -10,9 +10,10 @@ $env.config.cursor_shape.emacs = "blink_line"
 
 # we want to cache this since it's slow to call
 let hst = sys host
+let os_ver = $hst.long_os_version
 
 # path is not set on macOS for some reason
-if $hst.long_os_version starts-with "macOS" {
+if $os_ver starts-with "macOS" {
     $env.PATH = ($env.PATH | prepend '/run/current-system/sw/bin/')
 }
 
@@ -55,7 +56,6 @@ alias gp = git push
 # nix things
 alias nrp = nix repl
 
-let os_ver = $hst.long_os_version
 alias nr = if $os_ver starts-with "Linux" { nh os switch } else if $os_ver starts-with "macOS" { nh darwin switch } else { "my paws" }
 
 # these are aliases that i made to work like fish ones.
@@ -88,6 +88,16 @@ $env.config.keybindings ++= [
         }
     }
 ]
+
+# +------------------+
+# |     Commands     |
+# +------------------+
+
+# replacement for `command & disown`,
+# spawn something and make it explode into the background instantly
+def --wrapped sp [...cmd: string] {
+    ^sh -c 'nohup "$@" >/dev/null 2>&1 &' sh ...$cmd
+}
 
 # +-----------------+
 # |   Completions   |
