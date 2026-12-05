@@ -11,7 +11,7 @@ if fs.exists(secrets_path) then
 	local file = fs.read_str(secrets_path)
 	local api_key, shared_secret = file:match("([^\n]+)\n([^\n]+)")
 
-	rmpcd.install("#builtin.lastfm"):setup({
+	rmpcd.install({ url = "https://github.com/rmpc-org/rmpcd-lastfm.git" }):setup({
 		api_key = api_key,
 		shared_secret = shared_secret,
 		update_now_playing = true,
