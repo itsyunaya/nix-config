@@ -118,9 +118,9 @@
     "type": "git",
     "url": "https://tangled.org/itsyunaya.app/nightingale",
     "ref": "HEAD",
-    "rev": "00329227d6163635d281d19433a648e751784fb1",
-    "narHash": "sha256-3scXV9RihGo0QJZ2mEdg2eHvq5NT8QumNEucpScuUi0=",
-    "lastModified": 1796221034
+    "rev": "e0de13f7adb1d206de1e142a3acba1a38a83c910",
+    "narHash": "sha256-891hXGpFFjx1ruqK6QvwUcG+o1UXREl9utEOgxQfLmg=",
+    "lastModified": 1796528035
   },
   "nix-darwin": {
     "type": "github",
