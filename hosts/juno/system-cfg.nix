@@ -15,28 +15,16 @@
 		kernel.sysctl = { "fs.inotify.max_user_watches" = 1048576; };
 	};
 
-	# see https://github.com/manic-systems/nixos-core#synopsis
-	system.nixos-core.enable = true;
-	system.etc.overlay.enable = !config.system.nixos-core.enable;
-
 	services.fstrim.enable = true;
 
 	# ncro
 	nix.settings.substituters = lib.mkForce [ "http://localhost:8080" ];
 
-	nixpkgs = let
-		insecurePkgs = [ ];
-
-		hasItems = builtins.length insecurePkgs > 0;
-		warningMsg =
-			"Currently the following insecure packages are permitted to be installed: "
-			+ builtins.concatStringsSep ", " insecurePkgs;
-	in {
+	nixpkgs = {
 		hostPlatform = lib.mkDefault "x86_64-linux";
 
 		config = {
 			allowUnfree = true;
-			permittedInsecurePackages = lib.warnIf hasItems warningMsg insecurePkgs;
 		};
 	};
 
@@ -74,13 +62,4 @@
 
 		pam.services.ly.enableGnomeKeyring = true;
 	};
-
-	swapDevices = [{
-		device = "/var/lib/swapfile";
-		size = 16 * 1024; # 16 gb
-		# see https://wiki.nixos.org/wiki/Swap#discard
-		options = [ "discard" ];
-	}];
-
-	boot.zswap.enable = true;
 }

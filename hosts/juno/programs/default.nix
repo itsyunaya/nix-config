@@ -17,6 +17,7 @@
 	xdg.portal = {
 		enable = true;
 		wlr = {
+			# TODO: fix missing screen capture cmd
 			enable = true;
 		};
 	};
