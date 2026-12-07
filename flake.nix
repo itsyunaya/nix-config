@@ -19,10 +19,15 @@
 			pkgs = import inputs.nixpkgs { inherit system overlays; };
 			wrappers = import ./modules/wrappers { inherit pkgs inputs; };
 			fnLib = import ./lib/default.nix { inherit self pkgs; };
+
+			inherit (pkgs.lib) optional;
+			inherit (pkgs.stdenv.hostPlatform) isDarwin;
 		in
 			sysFn {
 				inherit system;
-				modules = modules ++ [ { nixpkgs.overlays = overlays ++ [ alejandra-overlay ]; } ];
+				modules = modules
+				++ [ { nixpkgs.overlays = overlays ++ [ alejandra-overlay ]; }]
+				++ (optional isDarwin (fnLib.recImport ./modules/macOS) );
 				specialArgs = { inherit fnLib self inputs wrappers; };
 			};
 

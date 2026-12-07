@@ -27,6 +27,7 @@ Furthermore, this repo uses the [adios](https://github.com/llakala/lladios) modu
 - `hosts/` Host-specific configuration for my devices
 - `lib/` Custom library functions which are used across my configs
 - `modules/` Collection of modules, generally device-agnostic
+    - `macOS/` Mac specific modules
     - `spicetify/` Minimal spicetify configuration
     - `wrappers/` Adios wrappers; my preferred way to configure a program
 - `flake.nix` Entrypoint
