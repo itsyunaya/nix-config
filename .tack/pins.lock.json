@@ -35,7 +35,20 @@
     "rev": "368f750d44ff491ba5e537d4ae6ed871b73f09e7",
     "narHash": "sha256-5boqgFrUtYendejASTo90MgA//DQZQf6X1Yb93aiMNE=",
     "lastModified": 1796586023,
-    "public": true
+    "public": true,
+    "patched": {
+      "path": "/nix/store/rz7sfn6iigir8dhr4lhs0v44vf8fwx2n-source",
+      "narHash": "sha256-GEuBMtupcbX/iy0z74Jsv68Fuvz4WupqGDgUUd+Evc0=",
+      "lastModified": 1796586023,
+      "patches": [
+        {
+          "source": "patches/adios-wrappers/a-w-keychain-darwin-fix.patch",
+          "file": "patches/adios-wrappers/a-w-keychain-darwin-fix.patch",
+          "sha256": "def21ab319e7da6b7c1c5c6f5e6067d9a3cdfcd5b6bad013f5fd0403bfe14040"
+        }
+      ],
+      "diff": "43a76a110f8787e4038bbcc635e5badd40f110de07ab92c72e1555a10fb60e1b"
+    }
   },
   "agenix": {
     "type": "github",

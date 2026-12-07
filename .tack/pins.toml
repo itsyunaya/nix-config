@@ -51,6 +51,7 @@ adios.url = "gh:llakala/lladios"
 adios-wrappers.url = "gh:llakala/adios-wrappers"
 #adios-wrappers.url = "path:../projects/adios-wrappers"
 adios-wrappers.follows = { adios = "adios" }
+adios-wrappers.patches = ["patches/adios-wrappers/a-w-keychain-darwin-fix.patch"]
 
 # https://github.com/ryantm/agenix
 agenix.url = "gh:ryantm/agenix"
