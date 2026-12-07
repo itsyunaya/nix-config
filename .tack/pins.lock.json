@@ -32,23 +32,10 @@
     "type": "github",
     "owner": "llakala",
     "repo": "adios-wrappers",
-    "rev": "241002cb7fba70a8e082bc3186a388de8909bee4",
-    "narHash": "sha256-ovm3yT9X9jMkr3nce1ulw5kfWYMAeedFfwWzWzJo530=",
-    "lastModified": 1796424023,
-    "public": true,
-    "patched": {
-      "path": "/nix/store/36c9jlpdqq9fjy2wlgwx63mq3iga8mvx-source",
-      "narHash": "sha256-pd5uyG8bHkGGoJl+FgqPTI128q7C6DYClkg+aPi7IUo=",
-      "lastModified": 1796424023,
-      "patches": [
-        {
-          "source": "patches/adios-wrappers/a-w-keychain-fix.patch",
-          "file": "patches/adios-wrappers/a-w-keychain-fix.patch",
-          "sha256": "717354b5b6a4fe85844d9f3205c0b4dd606cbf45b2fe87fd63ae3f212885ad2b"
-        }
-      ],
-      "diff": "302a7004bc67a0b1a0fd051cd2dbe0ffec9c81211c5cbd7821dcb66dc5b3afb0"
-    }
+    "rev": "368f750d44ff491ba5e537d4ae6ed871b73f09e7",
+    "narHash": "sha256-5boqgFrUtYendejASTo90MgA//DQZQf6X1Yb93aiMNE=",
+    "lastModified": 1796586023,
+    "public": true
   },
   "agenix": {
     "type": "github",
