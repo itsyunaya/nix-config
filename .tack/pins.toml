@@ -92,6 +92,7 @@ zen-browser.omit_inputs = [ "home-manager" ]
 # replacement for the mango flake since it uses flake parts (ew)
 mango-src.url = "gh:mangowm/mango"
 mango-src.type = "fetch"
-scenefx-src.url = "gh:wlrfx/scenefx"
+# latest scenefx mango works with
+scenefx-src.url = "gh:wlrfx/scenefx?rev=440b256c9eb1f73f144aa8719e194ed5c37a36b5"
 scenefx-src.type = "fetch"
 

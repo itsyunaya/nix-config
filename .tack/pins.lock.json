@@ -14,7 +14,7 @@
     "nixos-core": "github:manic-systems/nixos-core",
     "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
     "rmpc": "github:mierak/rmpc",
-    "scenefx-src": "github:wlrfx/scenefx",
+    "scenefx-src": "github:wlrfx/scenefx?rev=440b256c9eb1f73f144aa8719e194ed5c37a36b5",
     "spicetify-nix": "github:Gerg-L/spicetify-nix",
     "xwl-notifier": "github:itsyunaya/xwl-notifier-rs",
     "zen-browser": "github:0xc000022070/zen-browser-flake"
@@ -76,13 +76,14 @@
     "type": "github",
     "owner": "mangowm",
     "repo": "mango",
-    "rev": "8b87008eab36e88030243f008d161a7c90c9988a",
-    "narHash": "sha256-7hqlVEp3REaIYOyoK4JTCxbUd+CUU85ExS4rcpvAE8w=",
-    "lastModified": 1794993074,
+    "rev": "6ac624f4f09b906446530951816bbcc88032656a",
+    "narHash": "sha256-LUmT8FF4QkRbGnKGQWU0X5ND0vgVdKaD8wMBBnH/5fM=",
+    "lastModified": 1796528601,
     "archive": {
-      "hash": "sha256-QAgTXrK+yI/AsBzAP57oGpvNO0bVUlUyenYFf0WyhUc=",
-      "outHash": "sha256-3Z1blZCRLZCk1jg42epeokyTufRCE6KJqCv384kke4k="
-    }
+      "hash": "sha256-34913fopeuZg71iax0CEa0Ob/C5GIttWzN0NwiZ6g7Q=",
+      "outHash": "sha256-R5MZsTZI2rB1pyde+w6RyY0yTnGgLbl6Wm/lo02RgcY="
+    },
+    "public": true
   },
   "meowvim": {
     "type": "git",
@@ -147,12 +148,12 @@
     "type": "github",
     "owner": "wlrfx",
     "repo": "scenefx",
-    "rev": "40c7188fe44e0701987ae690f7bbef7376efa8d4",
-    "narHash": "sha256-vtbNnulPCxHtOopiFJFG9k9VXIXh0V2N1G+iXyBa2WM=",
-    "lastModified": 1796115305,
+    "rev": "440b256c9eb1f73f144aa8719e194ed5c37a36b5",
+    "narHash": "sha256-q5yFSNkIIUmYX46/GCYBEYCJfFEBjxfsx5ueZojZ6ew=",
+    "lastModified": 1793044137,
     "archive": {
-      "hash": "sha256-KQTQnPznc8jTEC4Y9Rn35DOES2ky7g3M4vcEQKvf9JI=",
-      "outHash": "sha256-NyzEhFHk7pOjjUzeby/b3QAVt4AJVsqe73GwbgDBYTA="
+      "hash": "sha256-p57aU/8s/lffgGXzHMu6UYosPU5yzKLpHZnut8akR/o=",
+      "outHash": "sha256-tIj9AEHsBrAGS1CPDnpxBiWgumDvlqYLh8fcjaqMQwM="
     },
     "public": true
   },
