@@ -15,8 +15,9 @@
 		};
 
 		# previously managed with hjem, but this is simpler
-		etc."wallpapers" = {
-			source = "${self}/assets/wallpapers/";
+		etc = {
+			"wallpapers".source = "${self}/assets/wallpapers/";
+			"motd".text = "(^-^*)/";
 		};
 	};
 }
