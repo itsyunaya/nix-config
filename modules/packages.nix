@@ -19,7 +19,6 @@ in {
 			;
 	}
 	++ (mapWrappers wrappers [
-		"bat"
 		"eza"
 		"fd"
 		"less"
