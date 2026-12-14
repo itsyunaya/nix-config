@@ -7,6 +7,7 @@
     imports = [
     	(fnLib.recImport "${self}/hosts/callisto/modules")
 		./secrets
+		"${self}/modules/nushell.nix"
     ];
 
 	time.timeZone = "Europe/Berlin";
@@ -17,6 +18,7 @@
 			callisto = {
 				isNormalUser = true;
 				extraGroups = [ "wheel" ];
+				shell = pkgs.nushell;
 				openssh.authorizedKeys.keys = [
 					"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMKAyCE8xE6Oxa/kW9BmEL8XTaQvNPNdyRXVIOKJa3pZ key"
 				];
@@ -37,7 +39,6 @@
 		age
 		git
 		kitty.terminfo
-		vim
 		wget
 
 		inputs.circus.packages.${pkgs.stdenv.hostPlatform.system}.circus-cli
