@@ -157,8 +157,14 @@ $env.config.completions.external = {
 let colour_secondary = ansi magenta
 
 def create_left_prompt [] {
-    # split prevents stuff like "ashleys-macbook-pro.local"
-    let hostname = $hst.hostname | split row '.' | first
+    let hostname = if (which scutil | is-not-empty) {
+        # getting hostname via other means on macOS is
+        # unreliable, since it can change based on network
+        ^scutil --get LocalHostName | str trim
+    } else { 
+        # split prevents stuff like .local prefixes
+        $hst.hostname | split row '.' | first
+    };
     let username = whoami
     let cwd = match ($env.PWD | path relative-to $nu.home-dir) {
         null => $env.PWD
