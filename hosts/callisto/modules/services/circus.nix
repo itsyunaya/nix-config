@@ -28,8 +28,12 @@
 				public_key = "ci.itsyunaya.app-1:ZHn4JGVRbjhEJea5DjYOfr7wMT4PzP5GyDBrbR3ibJw=";
 			};
 
-			evaluator.poll_interval = 300;
-			evaluator.restrict_eval = true;
+			evaluator = {
+				poll_interval = 300;
+				restrict_eval = true;
+				# needed for nib
+				allowed_uris = [ "git+https://github.com/manic-systems/nixon" ];
+			};
 			queue_runner.workers = 8;
 			queue_runner.build_timeout = 7200;
 
