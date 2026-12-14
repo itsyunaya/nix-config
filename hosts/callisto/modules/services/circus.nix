@@ -8,7 +8,7 @@
 		evaluator.enable = true;
 		queueRunner.enable = true;
 
-		evaluatorPackage = inputs.circus.packages.${pkgs.stdenv.hostPlatform.system}.circus-evaluator.overrideAttrs (old: {
+		evaluatorPackage = inputs.circus.packages.${pkgs.stdenv.hostPlatform.system}.circus-evaluator.overrideAttrs (_: {
 			RUST_MIN_STACK = "35651584";
 		});
 

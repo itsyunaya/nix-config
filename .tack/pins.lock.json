@@ -102,9 +102,9 @@
     "type": "git",
     "url": "https://tangled.org/itsyunaya.app/meowvim",
     "ref": "HEAD",
-    "rev": "a57e262cd0690c1c5ef08bc27dfe8c8e25adc5ec",
-    "narHash": "sha256-1YWiBh4jNxEPSMbpOH+MpwYbhfLooAXGNgtPQdvSg0A=",
-    "lastModified": 1796332112
+    "rev": "079f8229ff49dfe2082ddca6a2dea1611854100a",
+    "narHash": "sha256-TRj7Ikji4KgAIqwafwItLDofiOs/05Ls7uG82nCVgoo=",
+    "lastModified": 1797209696
   },
   "ncro": {
     "type": "github",

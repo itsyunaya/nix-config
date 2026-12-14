@@ -1,5 +1,5 @@
 { pkgs, inputs }: let
-	adios = inputs.adios.adios;
+	inherit (inputs.adios) adios;
 	adios-wrappers = import inputs.adios-wrappers { inherit adios; };
 
 	root = {

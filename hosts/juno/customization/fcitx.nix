@@ -1,8 +1,8 @@
 { pkgs, ... }: {
 	# ~15mb of deps that i don't need
 	nixpkgs.overlays = [
-		(final: prev: {
-			qt6Packages = prev.qt6Packages.overrideScope (qfinal: qprev: {
+		(_: prev: {
+			qt6Packages = prev.qt6Packages.overrideScope (_: qprev: {
 				fcitx5-with-addons = qprev.fcitx5-with-addons.override {
 					withConfigtool = false;
 				};

@@ -31,6 +31,7 @@
 	networking = {
 		hostName = "juno";
 		networkmanager.enable = true;
+		firewall.allowedTCPPorts = [ 9090 ]; # for development stuff
 	};
 
 	hardware = {

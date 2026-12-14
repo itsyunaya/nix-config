@@ -7,7 +7,7 @@
 	outputs = { self }: let
 		inputs = import ./.tack;
 
-		alejandra-overlay = final: prev: {
+		alejandra-overlay = _: prev: {
 			alejandra = inputs.alejandra.packages.${prev.stdenv.hostPlatform.system}.default;
 		};
 

@@ -5,7 +5,7 @@
 	};
 
 	mutations = {
-		"/git".settings = promise ({ options }: {
+		"/git".settings = {
 			user = {
 				name = "itsyunaya";
 				email = "git@itsyunaya.app";
@@ -17,7 +17,7 @@
 			tag.gpgsign = true;
 
 			init.defaultBranch = "main";
-		});
+		};
 
 		"/fish".abbreviations = {
 			gs = "git status";

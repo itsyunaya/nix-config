@@ -27,5 +27,7 @@
 		# jvm
 		_JAVA_OPTIONS = ''-Djava.util.prefs.userRoot="${xdgConfigHome}"/java'';
 		GRADLE_USER_HOME = "${xdgDataHome}/gradle";
+
+		ALBEDO_HOME = "${xdgDataHome}/albedo";
 	};
 }
