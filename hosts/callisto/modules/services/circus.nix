@@ -32,7 +32,7 @@
 				poll_interval = 300;
 				restrict_eval = true;
 				# needed for nib
-				allowed_uris = [ "git+https://github.com/manic-systems/nixon" ];
+				allowed_uris = [ "git+https://github.com/manic-systems/nixon?ref=refs/heads/nib&rev=22f5f2b773face82684eaedd22f56f493a2d037a&submodules=1" ];
 			};
 			queue_runner.workers = 8;
 			queue_runner.build_timeout = 7200;

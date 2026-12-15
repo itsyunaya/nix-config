@@ -24,14 +24,16 @@
 				];
 			};
 
+			/*
 			smbuser = {
 				isSystemUser = true;
 				group = "smbuser";
 			};
+			*/
 		};
 
 		groups = {
-			smbuser = {};
+			#smbuser = {};
 		};
 	};
 
