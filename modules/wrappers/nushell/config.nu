@@ -166,7 +166,7 @@ def create_left_prompt [] {
         $hst.hostname | split row '.' | first
     };
     let username = whoami
-    let cwd = match ($env.PWD | path relative-to $nu.home-dir) {
+    let cwd = match (try { $env.PWD | path relative-to $nu.home-dir } catch { null }) {
         null => $env.PWD
         '' => '~'
         # another feature borrowed from fish, the dir shortening in the prompt cwd.
