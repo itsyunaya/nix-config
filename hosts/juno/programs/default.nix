@@ -2,6 +2,8 @@
 	programs = {
 		fuse.userAllowOther = true;
 
+		gpu-screen-recorder.enable = true;
+
 		gnupg.agent = {
 			enable = true;
 			enableSSHSupport = true;
