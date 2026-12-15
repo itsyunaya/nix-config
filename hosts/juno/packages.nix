@@ -40,6 +40,7 @@
 				ffmpegthumbnailer
 				gnome-themes-extra
 				keepassxc
+				nfs-utils
 				nicotine-plus
 				pinentry-qt
 				playerctl

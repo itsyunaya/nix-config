@@ -8,7 +8,6 @@
 		};
 
 		gnome.gnome-keyring.enable = true;
-		samba.enable = true;
 		udisks2.enable = true;
 
 		tailscale.enable = true;

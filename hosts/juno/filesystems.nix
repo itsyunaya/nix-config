@@ -15,5 +15,11 @@
 			device = "/dev/disk/by-uuid/fa8cc4d8-b6c0-45c1-8d4a-5d776a176383";
 			fsType = "ext4";
 		};
+
+		"/mnt/nfs-main" = {
+			device = "100.115.15.84:/srv/data";
+			fsType = "nfs";
+			options = [ "x-systemd.automount" "noauto" "x-systemd.idle-timeout=600" "_netdev" ];
+		};
 	};
 }
