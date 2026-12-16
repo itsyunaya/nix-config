@@ -63,6 +63,7 @@
 
 					inputs.agenix.nixosModules.default
 					inputs.circus.nixosModules.default
+					inputs.glorp.nixosModules.default
 				];
 			};
 

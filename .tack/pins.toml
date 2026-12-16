@@ -64,6 +64,9 @@ alejandra.omit_inputs = [ "fenix" ]
 # https://github.com/manic-systems/circus
 circus.url = "manic:circus"
 
+# https://tangled.org/itsyunaya.app/glorp
+glorp.url = "tg:itsyunaya.app/glorp"
+
 # https://tangled.org/itsyunaya.app/meowvim
 meowvim.url = "tg:itsyunaya.app/meowvim"
 

@@ -29,6 +29,7 @@
 				81 # nextcloud local
 				9090 # prometheus web dashboard
 				9020 # miniflux
+				9030 # glorp
 			];
 		};
 	};

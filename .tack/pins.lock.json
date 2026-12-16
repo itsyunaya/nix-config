@@ -6,6 +6,7 @@
     "alejandra": "github:itsyunaya/alejandra-opinionated",
     "circus": "github:manic-systems/circus",
     "crane": "github:ipetkov/crane",
+    "glorp": "git+https://tangled.org/itsyunaya.app/glorp",
     "mango-src": "github:mangowm/mango",
     "meowvim": "git+https://tangled.org/itsyunaya.app/meowvim",
     "ncro": "github:manic-systems/ncro",
@@ -84,6 +85,14 @@
     "narHash": "sha256-YWX0RjFUUEPLpV0YAtHc9YNWkcR8Y7RDJ97E5Dmo5gE=",
     "lastModified": 1796168165,
     "public": true
+  },
+  "glorp": {
+    "type": "git",
+    "url": "https://tangled.org/itsyunaya.app/glorp",
+    "ref": "HEAD",
+    "rev": "61909dc2df0bb983b0353f024b31c725f6a42698",
+    "narHash": "sha256-IDnUnyEW73vIOmyXd4XDJYiJ/R3kJ5FLPzr1H2XfciI=",
+    "lastModified": 1797433650
   },
   "mango-src": {
     "type": "github",
