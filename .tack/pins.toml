@@ -85,6 +85,9 @@ rmpc.url = "gh:mierak/rmpc"
 # https://github.com/Gerg-L/spicetify-nix/
 spicetify-nix.url = "gh:Gerg-L/spicetify-nix"
 
+# https://tangled.org/tranquil.farm/tranquil-pds
+tranquil-pds.url = "tg:tranquil.farm/tranquil-pds"
+
 # https://github.com/itsyunaya/xwl-notifier-rs
 xwl-notifier.url = "gh:itsyunaya/xwl-notifier-rs"
 

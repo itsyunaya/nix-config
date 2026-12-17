@@ -10,6 +10,10 @@
 				forceSSL = true;
 				root = "/var/www/itsyunaya-app";
 
+				locations."/" = {
+					tryFiles = "$uri $uri/ /index.html";
+				};
+
 				sslCertificate = "/var/lib/nginx/certs/cloudflare.crt";
 				sslCertificateKey = "/var/lib/nginx/certs/cloudflare.key";
 			};
@@ -37,9 +41,24 @@
 					proxyPass = "http://127.0.0.1:9030";
 					extraConfig = ''
 						proxy_set_header X-Real-IP $remote_addr;
-						proxy_set_header X-Real-IP $remote_addr;
+						proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 						proxy_set_header X-Forwarded-Proto $scheme;
-						client_max_body_size 50M;
+					'';
+				};
+
+				sslCertificate = "/var/lib/nginx/certs/cloudflare.crt";
+				sslCertificateKey = "/var/lib/nginx/certs/cloudflare.key";
+			};
+
+			${config.services.tranquil-pds.settings.server.hostname} = {
+				forceSSL = true;
+				locations."/" = {
+					proxyPass = "http://[::1]:9040";
+					proxyWebsockets = true;
+					recommendedProxySettings = true;
+					extraConfig = ''
+						proxy_read_timeout 3600s;
+						proxy_send_timeout 3600s;
 					'';
 				};
 

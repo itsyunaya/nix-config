@@ -17,6 +17,7 @@
     "rmpc": "github:mierak/rmpc",
     "scenefx-src": "github:wlrfx/scenefx?rev=440b256c9eb1f73f144aa8719e194ed5c37a36b5",
     "spicetify-nix": "github:Gerg-L/spicetify-nix",
+    "tranquil-pds": "git+https://tangled.org/tranquil.farm/tranquil-pds",
     "xwl-notifier": "github:itsyunaya/xwl-notifier-rs",
     "zen-browser": "github:0xc000022070/zen-browser-flake"
   },
@@ -187,6 +188,14 @@
     "narHash": "sha256-0k9qDhBBmtW00gO8/4ad3su0YPDkk+fj4J8Dkh0DV+M=",
     "lastModified": 1796562189,
     "public": true
+  },
+  "tranquil-pds": {
+    "type": "git",
+    "url": "https://tangled.org/tranquil.farm/tranquil-pds",
+    "ref": "HEAD",
+    "rev": "30ddd0cd0f3b1b489d9d38747bb99609e96309c7",
+    "narHash": "sha256-RGqwlCtC8doJWJx2h5zMmOumOU4fJyozKvatbqA/Pvg=",
+    "lastModified": 1797436681
   },
   "xwl-notifier": {
     "type": "github",
