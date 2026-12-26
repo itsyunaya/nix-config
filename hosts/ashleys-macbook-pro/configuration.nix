@@ -19,7 +19,6 @@ in {
 	environment = {
 		variables = {
 			"PATH" = "$PATH:$HOME/.local/bin";
-			"EDITOR" = "nvim";
 		};
 	};
 
