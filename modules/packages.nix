@@ -16,6 +16,7 @@ in {
 			alejandra
 			jq
 			musicpresence
+			tangled-cli
 			;
 	}
 	++ (mapWrappers wrappers [

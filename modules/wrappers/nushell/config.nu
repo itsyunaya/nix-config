@@ -59,6 +59,8 @@ alias ga = git add -A
 alias gap = git add --patch
 alias gp = git push
 
+alias tg = tangled
+
 # nix things
 alias nrp = nix repl
 
