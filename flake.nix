@@ -8,7 +8,9 @@
 		inputs = import ./.tack;
 
 		alejandra-overlay = _: prev: {
-			alejandra = inputs.alejandra.packages.${prev.stdenv.hostPlatform.system}.default;
+			alejandra = inputs.alejandra.packages.${prev.stdenv.hostPlatform.system}.default.overrideAttrs (_: {
+				doCheck = false;
+			});
 		};
 
 		mkHost = { system, modules, overlays ? [] }: let
@@ -26,8 +28,8 @@
 			sysFn {
 				inherit system;
 				modules = modules
-				++ [ { nixpkgs.overlays = overlays ++ [ alejandra-overlay ]; }]
-				++ (optional isDarwin (fnLib.recImport ./modules/macOS) );
+				++ [ { nixpkgs.overlays = overlays ++ [ alejandra-overlay ]; } ]
+				++ (optional isDarwin (fnLib.recImport ./modules/macOS));
 				specialArgs = { inherit fnLib self inputs wrappers; };
 			};
 
