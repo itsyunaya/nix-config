@@ -64,7 +64,21 @@ alias tg = tangled
 # nix things
 alias nrp = nix repl
 
-alias nr = if $os_ver starts-with "Linux" { nh os switch } else if $os_ver starts-with "macOS" { nh darwin switch } else { "my paws" }
+alias nr = match $os_ver {
+    $x if $x =~ '^Linux' => {
+        if $hst.hostname starts-with "callisto" {
+            nixos-rebuild switch --sudo --flake ~/sysflake
+        } else { nh os switch }
+    }
+    $x if $x =~ '^macOS' => { nh darwin switch }
+    _ => {
+        error make {
+            msg: "Cannot create rebuild alias"
+            labels: [{text: "Not any recognized system" span: (metadata $os_ver).span}]
+            help: "Try defining Nix rebuild behaviour for your current system"
+        }
+    }
+}
 
 # these are aliases that i made to work like fish ones.
 # you type them, press enter, and can then add an arg to them!
