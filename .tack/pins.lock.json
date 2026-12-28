@@ -90,9 +90,9 @@
     "type": "git",
     "url": "https://tangled.org/itsyunaya.app/glorp",
     "ref": "HEAD",
-    "rev": "46f525ba712bf53a8bc43c7caa50701d79df2f4a",
-    "narHash": "sha256-j/MqFyXaYozhNyvqX8slBqOdRrsTRAqoiM3O14PQIGw=",
-    "lastModified": 1797952281
+    "rev": "4a16335ef1f9fde9c847213ac0f4e367e04fda72",
+    "narHash": "sha256-KkhbNXSHrgraelDOjRp5GXX0cra2hlOBOMJEumfHhaY=",
+    "lastModified": 1798481352
   },
   "mango-src": {
     "type": "github",
