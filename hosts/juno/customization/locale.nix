@@ -9,6 +9,7 @@
 				liberation_ttf
 				noto-fonts-color-emoji
 				twemoji-color-font
+				monocraft
 				;
 
 			inherit (pkgs.nerd-fonts) jetbrains-mono;

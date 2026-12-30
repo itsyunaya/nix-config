@@ -32,7 +32,7 @@
 			inherit
 				(pkgs)
 				alsa-utils
-				aseprite
+				#aseprite
 				awww
 				btop
 				darkly
